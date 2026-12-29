@@ -1,0 +1,137 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-bg-primary: #fafafa;
+	--color-text-primary: #1d1d1f;
+	--color-text-secondary: #86868b;
+	--color-accent: #0071e3;
+	--color-accent-hover: #0077ed;
+	--color-card-bg: #f5f5f7;
+	--color-dark-bg: #000000;
+	--font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+		'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		font-family: var(--font-sans);
+		background-color: #fafafa;
+		color: #1d1d1f;
+		overflow-x: clip;
+	}
+
+	body {
+		background-color: #fafafa;
+		color: #1d1d1f;
+		font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+		overflow-x: clip;
+	}
+
+	:focus-visible {
+		outline: 2px solid #0071e3;
+		outline-offset: 3px;
+		border-radius: 6px;
+	}
+}
+
+/* Subtle scroll-reveal utilities */
+.reveal {
+	opacity: 0;
+	transform: translateY(20px);
+	transition:
+		opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+		transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+	will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.reveal-delay-1 {
+	transition-delay: 80ms;
+}
+
+.reveal-delay-2 {
+	transition-delay: 160ms;
+}
+
+.reveal-delay-3 {
+	transition-delay: 240ms;
+}
+
+.reveal-delay-4 {
+	transition-delay: 320ms;
+}
+
+/* Subtle hero entrance animation */
+@keyframes hero-fade-up {
+	from {
+		opacity: 0;
+		transform: translateY(18px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.hero-enter {
+	opacity: 0;
+	animation: hero-fade-up 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-enter-1 {
+	animation-delay: 60ms;
+}
+
+.hero-enter-2 {
+	animation-delay: 160ms;
+}
+
+.hero-enter-3 {
+	animation-delay: 260ms;
+}
+
+.hero-enter-4 {
+	animation-delay: 360ms;
+}
+
+/* Subtle ambient float for minimal hero visual */
+@keyframes gentle-pulse {
+	0%,
+	100% {
+		opacity: 0.45;
+		transform: scale(1);
+	}
+	50% {
+		opacity: 0.75;
+		transform: scale(1.04);
+	}
+}
+
+.ambient-ring {
+	animation: gentle-pulse 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	.reveal,
+	.hero-enter {
+		opacity: 1 !important;
+		transform: none !important;
+		transition: none !important;
+		animation: none !important;
+	}
+
+	.ambient-ring {
+		animation: none !important;
+	}
+}
