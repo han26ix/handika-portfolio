@@ -1,54 +1,21 @@
-# sv
+# Handika. — Personal Portfolio
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+An Apple-inspired personal portfolio website built for **Handika** (Software Engineer & Data Scientist, Indonesia) using **Svelte 5**, **SvelteKit**, **TypeScript**, **Tailwind CSS**, and **Bun**.
 
-## Creating a project
+## Commands
 
-If you're seeing this, you've probably already done this step. Congrats!
+Run all commands from the `handika-portfolio` directory:
 
-```sh
-# create a new project
-npx sv create my-app
+```bash
+bun install       # Install dependencies
+bun run dev       # Start the local development server
+bun run check     # Sync SvelteKit types and run svelte-check
+bun run build     # Build the static production site into build/
+bun run preview   # Preview the production build locally
 ```
 
-To recreate this project with the same configuration:
+## Customization
 
-```sh
-# recreate this project
-bun x sv@1.12.1 create --template minimal --types ts --add tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install bun handika-portfolio
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
+- **Projects**: Update `src/lib/data/projects.ts` with real GitHub URLs, live demo URLs, and screenshots.
+- **Skills**: Update `src/lib/data/skills.ts` to add or reorganize technologies.
+- **Contact & Footer Links**: Replace the placeholder email (`handika@example.com`), GitHub, LinkedIn, and website links in `src/lib/components/Contact.svelte` and `src/lib/components/Footer.svelte`.
