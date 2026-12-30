@@ -9,7 +9,7 @@
 	import Footer from '#lib/components/Footer.svelte';
 </script>
 
-<div class="min-h-screen bg-[#FAFAFA] text-[#1D1D1F]">
+<div class="min-h-screen bg-[#FAFAFA] text-[#1D1D1F] transition-colors duration-250 dark:bg-[#000000] dark:text-[#F5F5F7]">
 	<Navbar />
 	<main>
 		<Hero />
