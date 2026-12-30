@@ -46,13 +46,13 @@
 						learning, or simply say hello, feel free to reach out.
 					</p>
 
-					<div class="mt-8 flex flex-wrap items-center gap-3.5">
+					<div class="mt-8 flex items-center gap-3.5">
 						<a
 							href="mailto:handikasyam.dev@gmail.com"
-							class="inline-flex items-center gap-2 rounded-full bg-[#0071E3] px-7 py-3.5 text-[15px] font-medium text-white transition-all duration-200 hover:bg-[#0077ED] active:scale-[0.98] dark:bg-[#0A84FF] dark:hover:bg-[#409CFF]"
+							class="inline-flex w-full max-w-full min-w-0 items-center justify-center gap-2 rounded-full bg-[#0071E3] px-4 py-3 text-[13px] font-medium text-white transition-all duration-200 hover:bg-[#0077ED] active:scale-[0.98] sm:w-auto sm:px-7 sm:py-3.5 sm:text-[15px] dark:bg-[#0A84FF] dark:hover:bg-[#409CFF]"
 						>
-							<Mail size={16} strokeWidth={2} />
-							handikasyam.dev@gmail.com
+							<Mail size={16} strokeWidth={2} class="shrink-0" />
+							<span class="min-w-0 break-all sm:break-normal">handikasyam.dev@gmail.com</span>
 						</a>
 					</div>
 				</div>
